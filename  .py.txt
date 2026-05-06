@@ -1,0 +1,14 @@
+.py
+from flask import Flask, request, jsonify
+
+app = Flask(__name__)
+
+@app.route('/chat', methods=['POST'])
+def chat():
+    user_query = request.json.get("query")
+    # Simple logic for demo
+    return jsonify({"response": "This is a response from the NIST AI Server."})
+
+if __name__ == '__main__':
+    app.run(debug=True)
+

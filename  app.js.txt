@@ -1,0 +1,25 @@
+app.js
+function sendMessage() {
+    let input = document.getElementById("user-input").value.toLowerCase();
+    let chatBox = document.getElementById("chat-box");
+
+    if (input.trim() === "") return;
+
+    chatBox.innerHTML += `<div class="user-msg">${input}</div>`;
+    document.getElementById("user-input").value = "";
+
+    let response = "I'm sorry, I don't understand. Please ask about admissions, exams, or fees.";
+    
+    for (let key in faqData) {
+        if (input.includes(key)) {
+            response = faqData[key];
+            break;
+        }
+    }
+
+    setTimeout(() => {
+        chatBox.innerHTML += `<div class="bot-msg">${response}</div>`;
+        chatBox.scrollTop = chatBox.scrollHeight;
+    }, 500);
+}
+

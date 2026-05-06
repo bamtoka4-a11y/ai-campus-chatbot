@@ -1,0 +1,9 @@
+.js
+const faqData = {
+    "admission": "Admissions for 2026 are open. You can apply through the official NIST portal.",
+    [span_6](start_span)"exam": "The exam timetable is available on the official college website under the examination section[span_6](end_span).",
+    "fee": "The fee structure varies by department. Please visit the administrative office for details.",
+    "hostel": "Hostels provide 24/7 water, electricity, and Wi-Fi. Separate wings for boys and girls.",
+    "hello": "Hello! How can I help you today with NIST campus services?"
+};
+
